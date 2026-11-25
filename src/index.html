@@ -1,12 +1,96 @@
 <!DOCTYPE html>
-<html lang='en'>
+<html lang="pt-BR">
 <head>
-    <meta charset='utf-8'>
-    <meta name='viewport' content='width=device-width, initial-scale=1'>
-    <title>Page Title</title>
-    <link rel='stylesheet' href='main.css'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho Web | ODS 8</title>
+    <link rel="stylesheet" href="output.css">
 </head>
-<body>
-    
+<body class="bg-fundo-page text-texto-main min-h-screen flex flex-col">
+
+    <header class="sticky top-0 z-10 bg-superficie border-b border-borda p-4">
+        <nav>
+            <ul class="flex justify-center gap-8 text-sm">
+                <li><a href="index.html" class="font-bold text-capital-navy border-b-2 border-capital-navy pb-1">Início</a></li>
+                <li><a href="painel.html" class="text-texto-muted hover:text-capital-navy">Painel Gráfico</a></li>
+                <li><a href="acervo.html" class="text-texto-muted hover:text-capital-navy">Acervo</a></li>
+                <li><a href="fontes.html" class="text-texto-muted hover:text-capital-navy">Fontes</a></li>
+                <li><a href="sobre.html" class="text-texto-muted hover:text-capital-navy">Sobre</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="flex-1 container mx-auto px-4 md:px-12 py-12 space-y-16">
+
+        <section class="max-w-2xl space-y-6">
+            <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+                Análise do Capital vs. Trabalho no Brasil (r &gt; g)
+            </h1>
+
+            <p class="text-base md:text-lg text-texto-muted">
+                Explore juros, crescimento econômico e distribuição de renda no Brasil.
+            </p>
+
+            <a href="painel.html" class="inline-flex items-center gap-2 bg-capital-navy hover:bg-capital-hover text-white text-sm font-bold px-6 py-3 rounded-lg">
+                <i class="fas fa-chart-bar"></i>
+                <span>Acessar Painel Gráfico</span>
+                <i class="fas fa-arrow-right text-xs"></i>
+            </a>
+        </section>
+
+        <section class="grid md:grid-cols-3 gap-4">
+
+            <article class="bg-superficie border border-borda rounded-xl p-6 flex flex-col justify-between gap-6">
+                <div class="space-y-3">
+                    <h3 class="font-bold">Selic Média Mês (r)</h3>
+                    <p class="text-xs text-texto-muted">-- Dados a integrar (Sprint 3)</p>
+                    <p class="text-sm text-texto-muted">
+                        Referência de juros básicos da economia; proxy de <em>r</em>, evidenciando a remuneração financeira no Brasil.
+                    </p>
+                </div>
+                <p class="text-xs text-texto-muted pt-3 border-t border-borda">Fonte: Banco Central do Brasil (SGS)</p>
+            </article>
+
+            <article class="bg-superficie border border-borda rounded-xl p-6 flex flex-col justify-between gap-6">
+                <div class="space-y-3">
+                    <h3 class="font-bold">Crescimento PIB Real (g)</h3>
+                    <p class="text-xs text-texto-muted">-- Dados a integrar (Sprint 3)</p>
+                    <p class="text-sm text-texto-muted">
+                        Variação da atividade econômica produtiva, descontados os efeitos da inflação acumulada.
+                    </p>
+                </div>
+                <p class="text-xs text-texto-muted pt-3 border-t border-borda">Fonte: Ipeadata / IBGE</p>
+            </article>
+
+            <article class="bg-superficie border border-borda rounded-xl p-6 flex flex-col justify-between gap-6">
+                <div class="space-y-3">
+                    <h3 class="font-bold">Desigualdade Acumulada</h3>
+                    <p class="text-xs text-texto-muted">-- Dados a integrar (Sprint 3)</p>
+                    <p class="text-sm text-texto-muted">
+                        Diferencial histórico entre o ganho patrimonial financeiro e a evolução do rendimento médio do trabalho.
+                    </p>
+                </div>
+                <p class="text-xs text-texto-muted pt-3 border-t border-borda">Fonte: Síntese Analítica (BCB &amp; IPEA)</p>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer class="bg-superficie border-t border-borda px-4 md:px-12 py-8 mt-12">
+        <div class="container mx-auto flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div>
+                <p class="font-bold text-sm text-capital-navy">Capital vs. Trabalho</p>
+                <p class="text-xs text-texto-muted mt-1">Economia e ODS 8 &bull; UFFS Chapecó (2026)</p>
+            </div>
+
+            <ul class="flex flex-wrap gap-4 text-xs font-bold text-capital-navy">
+                <li><a href="https://www.bcb.gov.br/">Banco Central</a></li>
+                <li><a href="http://www.ipeadata.gov.br/">Ipeadata / IBGE</a></li>
+                <li><a href="https://gtagenda2030.org.br/ods/ods8/">ONU &bull; ODS 8</a></li>
+            </ul>
+        </div>
+    </footer>
+
 </body>
 </html>

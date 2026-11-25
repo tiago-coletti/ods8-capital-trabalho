@@ -1,1 +1,13 @@
 @import "tailwindcss";
+
+@theme {
+    --color-capital-navy: #A21942; 
+    --color-capital-hover: #7D1232;   
+    --color-fundo-page: #FAFAFA;      
+    --color-superficie: #FFFFFF;     
+    --color-borda: #E5E5E5;  
+    --color-texto-main: #171717;     
+    --color-texto-muted: #525252;  
+
+    --spacing-18: 4.5rem; 
+}

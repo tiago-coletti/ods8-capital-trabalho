@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho Web | ODS 8</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+<body class="bg-fundo-page text-texto-main min-h-screen flex flex-col">
+
+    <header class="sticky top-0 z-10 bg-superficie border-b border-borda p-4">
+        <nav>
+            <ul class="flex justify-center gap-8 text-sm">
+                <li><a href="index.html" class="text-texto-muted hover:text-capital-navy">Início</a></li>
+                <li><a href="painel.html" class="text-texto-muted hover:text-capital-navy">Painel Gráfico</a></li>
+                <li><a href="acervo.html" class="text-texto-muted hover:text-capital-navy">Acervo</a></li>
+                <li><a href="fontes.html" class="text-texto-muted hover:text-capital-navy">Fontes</a></li>
+                <li><a href="sobre.html" class="font-bold text-capital-navy border-b-2 border-capital-navy pb-1">Sobre</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="flex-1 container mx-auto px-4 md:px-12 py-8 md:py-12 space-y-10">
+
+        <h1 class="text-2xl md:text-4xl font-bold">Equipe de Desenvolvimento e Pesquisa</h1>
+
+        <section class="space-y-5">
+            <h2 class="text-lg md:text-xl font-bold">Integrantes do projeto</h2>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <article class="bg-superficie border border-borda rounded-xl p-6 space-y-5">
+                    <div class="space-y-2">
+                        <h3 class="font-bold text-lg">Tiago Alfonso Neumann Coletti</h3>
+                        <p class="text-xs text-texto-muted leading-relaxed">
+                            Graduando em Ciência da Computação na UFFS (Campus Chapecó).
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 pt-4 border-t border-borda text-xs font-bold">
+                        <a href="https://github.com/tiago-coletti" target="_blank" rel="noopener noreferrer" class="flex-1 text-center border border-borda hover:border-capital-navy py-2 px-3 rounded-lg">
+                            <i class="fab fa-github mr-1.5"></i>GitHub
+                        </a>
+                        <a href="https://www.uffs.edu.br/uffs/home/" target="_blank" rel="noopener noreferrer" class="flex-1 text-center bg-fundo-page border border-borda hover:border-capital-navy text-capital-navy py-2 px-3 rounded-lg">
+                            <i class="fas fa-graduation-cap mr-1.5"></i>UFFS Chapecó
+                        </a>
+                    </div>
+                </article>
+
+                <article class="bg-superficie border border-borda rounded-xl p-6 space-y-5">
+                    <div class="space-y-2">
+                        <h3 class="font-bold text-lg">Filipe Alves</h3>
+                        <p class="text-xs text-texto-muted leading-relaxed">
+                            Graduando em Ciência da Computação na UFFS (Campus Chapecó).
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 pt-4 border-t border-borda text-xs font-bold">
+                        <a href="https://github.com/tiago-coletti/ods8-capital-trabalho" target="_blank" rel="noopener noreferrer" class="flex-1 text-center border border-borda hover:border-capital-navy py-2 px-3 rounded-lg">
+                            <i class="fab fa-github mr-1.5"></i>Repositório
+                        </a>
+                        <a href="https://www.uffs.edu.br/uffs/home/" target="_blank" rel="noopener noreferrer" class="flex-1 text-center bg-fundo-page border border-borda hover:border-capital-navy text-capital-navy py-2 px-3 rounded-lg">
+                            <i class="fas fa-graduation-cap mr-1.5"></i>UFFS Chapecó
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="space-y-5">
+            <h2 class="text-lg md:text-xl font-bold">Instituições e Licença</h2>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <article class="bg-superficie border border-borda rounded-xl p-6 space-y-3">
+                    <p class="text-xs font-bold uppercase tracking-wider text-texto-muted">Vínculo Acadêmico</p>
+                    <h3 class="font-bold">Universidade Federal da Fronteira Sul (UFFS)</h3>
+                    <p class="text-xs text-texto-muted leading-relaxed">
+                        Campus Chapecó &middot; Curso de Ciência da Computação (2026).
+                    </p>
+                </article>
+
+                <article class="bg-superficie border border-borda rounded-xl p-6 space-y-3">
+                    <h3 class="font-bold">Capital vs. Trabalho</h3>
+                    <p class="text-xs text-texto-muted leading-relaxed">
+                        Código-fonte aberto para consulta e uso didático em disciplinas de Economia, História, Sociologia e Computação.
+                    </p>
+                    <p class="text-xs">
+                        <a href="https://github.com/tiago-coletti/ods8-capital-trabalho" target="_blank" rel="noopener noreferrer" class="font-bold text-capital-navy hover:underline">
+                            github.com/tiago-coletti/ods8-capital-trabalho <i class="fas fa-arrow-up-right-from-square ml-1"></i>
+                        </a>
+                    </p>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-superficie border-t border-borda px-4 md:px-12 py-8 mt-12">
+        <div class="container mx-auto flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div>
+                <p class="font-bold text-sm text-capital-navy">Capital vs. Trabalho</p>
+                <p class="text-xs text-texto-muted mt-1">Economia e ODS 8 &bull; UFFS Chapecó (2026)</p>
+            </div>
+
+            <ul class="flex flex-wrap gap-4 text-xs font-bold text-capital-navy">
+                <li><a href="https://www.bcb.gov.br/">Banco Central</a></li>
+                <li><a href="http://www.ipeadata.gov.br/">Ipeadata / IBGE</a></li>
+                <li><a href="https://gtagenda2030.org.br/ods/ods8/">ONU &bull; ODS 8</a></li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+</html>
