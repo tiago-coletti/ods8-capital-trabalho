@@ -13,11 +13,17 @@ O projeto fundamenta-se nos diagnósticos de Thomas Piketty, Celso Furtado e out
 A identidade visual foi projetada se inspirando em portais de dados econômicos como "Our World in Data" e "World Inequality Database".
 
 **ODS 8 / Capital** | `#A21942` | Cabeçalhos, links e botões. |
+
 **Hover** | `#7D1232` | Hover de botões. |
+
 **Fundo da Página** | `#FAFAFA` | Fundo geral. |
+
 **Cards**`#FFFFFF` | Cards de conteúdo e rodapé. |
+
 **Bordas** `#E5E5E5` | Contornos de cards. |
+
 **Texto Principal** `#171717` | Títulos e subtítulos. |
+
 **Texto Secundário** `#525252` | Legendas e citações. |
 
 ### Justificativa da Escolha
